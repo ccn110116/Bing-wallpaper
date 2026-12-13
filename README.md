@@ -3,8 +3,8 @@
 
 -----BEGIN IMAGE-----
 
-![Poinsettia plant (© egiadone/Getty Images)](https://bing.com/th?id=OHR.PoinsettiaSparkle_EN-US2807284454_UHD.jpg&w=1000)
-*[Poinsettia plant (© egiadone/Getty Images)](https://bing.com/th?id=OHR.PoinsettiaSparkle_EN-US2807284454_UHD.jpg)*
+![Icelandic horses at sunset (© Jude Limage/Getty Images)](https://bing.com/th?id=OHR.FourGait_EN-US3037551528_UHD.jpg&w=1000)
+*[Icelandic horses at sunset (© Jude Limage/Getty Images)](https://bing.com/th?id=OHR.FourGait_EN-US3037551528_UHD.jpg)*
 
 ------END IMAGE------
 

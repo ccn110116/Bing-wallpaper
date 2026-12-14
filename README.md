@@ -3,8 +3,8 @@
 
 -----BEGIN IMAGE-----
 
-![Icelandic horses at sunset (© Jude Limage/Getty Images)](https://bing.com/th?id=OHR.FourGait_EN-US3037551528_UHD.jpg&w=1000)
-*[Icelandic horses at sunset (© Jude Limage/Getty Images)](https://bing.com/th?id=OHR.FourGait_EN-US3037551528_UHD.jpg)*
+![Common redpoll perched in alder during a snowstorm in New York (© Marie Read/Minden Pictures)](https://bing.com/th?id=OHR.CarduelisFlammea_EN-US3173535785_UHD.jpg&w=1000)
+*[Common redpoll perched in alder during a snowstorm in New York (© Marie Read/Minden Pictures)](https://bing.com/th?id=OHR.CarduelisFlammea_EN-US3173535785_UHD.jpg)*
 
 ------END IMAGE------
 

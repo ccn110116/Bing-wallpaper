@@ -3,8 +3,8 @@
 
 -----BEGIN IMAGE-----
 
-![Common redpoll perched in alder during a snowstorm in New York (© Marie Read/Minden Pictures)](https://bing.com/th?id=OHR.CarduelisFlammea_EN-US3173535785_UHD.jpg&w=1000)
-*[Common redpoll perched in alder during a snowstorm in New York (© Marie Read/Minden Pictures)](https://bing.com/th?id=OHR.CarduelisFlammea_EN-US3173535785_UHD.jpg)*
+![Christmas market in the Ravenna Gorge, Black Forest, Germany (© Arnulf Hettrich/Getty Images)](https://bing.com/th?id=OHR.BlackForest_EN-US3776423690_UHD.jpg&w=1000)
+*[Christmas market in the Ravenna Gorge, Black Forest, Germany (© Arnulf Hettrich/Getty Images)](https://bing.com/th?id=OHR.BlackForest_EN-US3776423690_UHD.jpg)*
 
 ------END IMAGE------
 

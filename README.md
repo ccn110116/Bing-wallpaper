@@ -3,8 +3,8 @@
 
 -----BEGIN IMAGE-----
 
-![Spruce forest and mountains at sunrise, Pokljuka, Slovenia (© 24K-Production/Alamy)](https://bing.com/th?id=OHR.Pokljuka_EN-US7749486814_UHD.jpg&w=1000)
-*[Spruce forest and mountains at sunrise, Pokljuka, Slovenia (© 24K-Production/Alamy)](https://bing.com/th?id=OHR.Pokljuka_EN-US7749486814_UHD.jpg)*
+![First Tadami River Bridge, Fukushima Prefecture, Japan (© iStock/Getty Images Plus)](https://bing.com/th?id=OHR.TadamiLineTrain_EN-US7961115982_UHD.jpg&w=1000)
+*[First Tadami River Bridge, Fukushima Prefecture, Japan (© iStock/Getty Images Plus)](https://bing.com/th?id=OHR.TadamiLineTrain_EN-US7961115982_UHD.jpg)*
 
 ------END IMAGE------
 

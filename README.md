@@ -3,8 +3,8 @@
 
 -----BEGIN IMAGE-----
 
-![First Tadami River Bridge, Fukushima Prefecture, Japan (© iStock/Getty Images Plus)](https://bing.com/th?id=OHR.TadamiLineTrain_EN-US7961115982_UHD.jpg&w=1000)
-*[First Tadami River Bridge, Fukushima Prefecture, Japan (© iStock/Getty Images Plus)](https://bing.com/th?id=OHR.TadamiLineTrain_EN-US7961115982_UHD.jpg)*
+![Porto Venere, La Spezia, Italy (© Sean Pavone/Getty Images)](https://bing.com/th?id=OHR.PortoVenere_EN-US4168711770_UHD.jpg&w=1000)
+*[Porto Venere, La Spezia, Italy (© Sean Pavone/Getty Images)](https://bing.com/th?id=OHR.PortoVenere_EN-US4168711770_UHD.jpg)*
 
 ------END IMAGE------
 

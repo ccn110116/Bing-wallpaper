@@ -3,8 +3,8 @@
 
 -----BEGIN IMAGE-----
 
-![Porto Venere, La Spezia, Italy (© Sean Pavone/Getty Images)](https://bing.com/th?id=OHR.PortoVenere_EN-US4168711770_UHD.jpg&w=1000)
-*[Porto Venere, La Spezia, Italy (© Sean Pavone/Getty Images)](https://bing.com/th?id=OHR.PortoVenere_EN-US4168711770_UHD.jpg)*
+![Two giant pandas climbing a tree, Sichuan, China (© Juan Carlos Munoz/Minden)](https://bing.com/th?id=OHR.Ailuropoda_EN-US5507875214_UHD.jpg&w=1000)
+*[Two giant pandas climbing a tree, Sichuan, China (© Juan Carlos Munoz/Minden)](https://bing.com/th?id=OHR.Ailuropoda_EN-US5507875214_UHD.jpg)*
 
 ------END IMAGE------
 

@@ -3,8 +3,8 @@
 
 -----BEGIN IMAGE-----
 
-![Two giant pandas climbing a tree, Sichuan, China (© Juan Carlos Munoz/Minden)](https://bing.com/th?id=OHR.Ailuropoda_EN-US5507875214_UHD.jpg&w=1000)
-*[Two giant pandas climbing a tree, Sichuan, China (© Juan Carlos Munoz/Minden)](https://bing.com/th?id=OHR.Ailuropoda_EN-US5507875214_UHD.jpg)*
+![Aurora borealis over Hamnøy in Norway (© Piotr Krzeslak/Shutterstock)](https://bing.com/th?id=OHR.Hamnoy_EN-US3177203529_UHD.jpg&w=1000)
+*[Aurora borealis over Hamnøy in Norway (© Piotr Krzeslak/Shutterstock)](https://bing.com/th?id=OHR.Hamnoy_EN-US3177203529_UHD.jpg)*
 
 ------END IMAGE------
 

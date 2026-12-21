@@ -3,8 +3,8 @@
 
 -----BEGIN IMAGE-----
 
-![Aurora borealis over Hamnøy in Norway (© Piotr Krzeslak/Shutterstock)](https://bing.com/th?id=OHR.Hamnoy_EN-US3177203529_UHD.jpg&w=1000)
-*[Aurora borealis over Hamnøy in Norway (© Piotr Krzeslak/Shutterstock)](https://bing.com/th?id=OHR.Hamnoy_EN-US3177203529_UHD.jpg)*
+![The Seventeen-Arch Bridge over Kunming Lake in Beijing Summer Palace, China (© bingdian/Getty Images)](https://bing.com/th?id=OHR.KunmingSolstice_EN-US5747347508_UHD.jpg&w=1000)
+*[The Seventeen-Arch Bridge over Kunming Lake in Beijing Summer Palace, China (© bingdian/Getty Images)](https://bing.com/th?id=OHR.KunmingSolstice_EN-US5747347508_UHD.jpg)*
 
 ------END IMAGE------
 

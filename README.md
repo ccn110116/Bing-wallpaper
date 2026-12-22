@@ -3,8 +3,8 @@
 
 -----BEGIN IMAGE-----
 
-![The Seventeen-Arch Bridge over Kunming Lake in Beijing Summer Palace, China (© bingdian/Getty Images)](https://bing.com/th?id=OHR.KunmingSolstice_EN-US5747347508_UHD.jpg&w=1000)
-*[The Seventeen-Arch Bridge over Kunming Lake in Beijing Summer Palace, China (© bingdian/Getty Images)](https://bing.com/th?id=OHR.KunmingSolstice_EN-US5747347508_UHD.jpg)*
+![Holiday lights on Cape Neddick Light in York, Maine (© DenisTangneyJr/Getty Images)](https://bing.com/th?id=OHR.HolidayNeddick_EN-US2663088849_UHD.jpg&w=1000)
+*[Holiday lights on Cape Neddick Light in York, Maine (© DenisTangneyJr/Getty Images)](https://bing.com/th?id=OHR.HolidayNeddick_EN-US2663088849_UHD.jpg)*
 
 ------END IMAGE------
 

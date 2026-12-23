@@ -3,8 +3,8 @@
 
 -----BEGIN IMAGE-----
 
-![Holiday lights on Cape Neddick Light in York, Maine (© DenisTangneyJr/Getty Images)](https://bing.com/th?id=OHR.HolidayNeddick_EN-US2663088849_UHD.jpg&w=1000)
-*[Holiday lights on Cape Neddick Light in York, Maine (© DenisTangneyJr/Getty Images)](https://bing.com/th?id=OHR.HolidayNeddick_EN-US2663088849_UHD.jpg)*
+![The Dome restaurant in Edinburgh, Scotland (© Chris Mitchell Photography/Getty Images)](https://bing.com/th?id=OHR.EdinburghHoliday_EN-US6050853867_UHD.jpg&w=1000)
+*[The Dome restaurant in Edinburgh, Scotland (© Chris Mitchell Photography/Getty Images)](https://bing.com/th?id=OHR.EdinburghHoliday_EN-US6050853867_UHD.jpg)*
 
 ------END IMAGE------
 

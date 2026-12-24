@@ -3,8 +3,8 @@
 
 -----BEGIN IMAGE-----
 
-![The Dome restaurant in Edinburgh, Scotland (© Chris Mitchell Photography/Getty Images)](https://bing.com/th?id=OHR.EdinburghHoliday_EN-US6050853867_UHD.jpg&w=1000)
-*[The Dome restaurant in Edinburgh, Scotland (© Chris Mitchell Photography/Getty Images)](https://bing.com/th?id=OHR.EdinburghHoliday_EN-US6050853867_UHD.jpg)*
+![Snow globes at a Christmas market in Salzburg, Austria (© George Pachantouris/Getty Images)](https://bing.com/th?id=OHR.SantaStockings_EN-US6378140542_UHD.jpg&w=1000)
+*[Snow globes at a Christmas market in Salzburg, Austria (© George Pachantouris/Getty Images)](https://bing.com/th?id=OHR.SantaStockings_EN-US6378140542_UHD.jpg)*
 
 ------END IMAGE------
 

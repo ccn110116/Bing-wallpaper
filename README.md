@@ -3,8 +3,8 @@
 
 -----BEGIN IMAGE-----
 
-![Snow globes at a Christmas market in Salzburg, Austria (© George Pachantouris/Getty Images)](https://bing.com/th?id=OHR.SantaStockings_EN-US6378140542_UHD.jpg&w=1000)
-*[Snow globes at a Christmas market in Salzburg, Austria (© George Pachantouris/Getty Images)](https://bing.com/th?id=OHR.SantaStockings_EN-US6378140542_UHD.jpg)*
+![Reindeer in winter, Lapland, Finland (© Oliver Borchert/Shutterstock)](https://bing.com/th?id=OHR.LittleReindeer_EN-US1060802126_UHD.jpg&w=1000)
+*[Reindeer in winter, Lapland, Finland (© Oliver Borchert/Shutterstock)](https://bing.com/th?id=OHR.LittleReindeer_EN-US1060802126_UHD.jpg)*
 
 ------END IMAGE------
 

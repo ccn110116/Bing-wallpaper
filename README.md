@@ -3,8 +3,8 @@
 
 -----BEGIN IMAGE-----
 
-![Aurora borealis over Ilulissat, Greenland (© nevereverro/Getty Images)](https://bing.com/th?id=OHR.GreenlandAurora_EN-US2568210084_UHD.jpg&w=1000)
-*[Aurora borealis over Ilulissat, Greenland (© nevereverro/Getty Images)](https://bing.com/th?id=OHR.GreenlandAurora_EN-US2568210084_UHD.jpg)*
+![Sas Bahu Temple, Gwalior Fort, Madhya Pradesh, India (© ImagesofIndia/Shutterstock)](https://bing.com/th?id=OHR.GwaliorTemple_EN-US3688152393_UHD.jpg&w=1000)
+*[Sas Bahu Temple, Gwalior Fort, Madhya Pradesh, India (© ImagesofIndia/Shutterstock)](https://bing.com/th?id=OHR.GwaliorTemple_EN-US3688152393_UHD.jpg)*
 
 ------END IMAGE------
 

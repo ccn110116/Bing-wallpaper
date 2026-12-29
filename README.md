@@ -3,8 +3,8 @@
 
 -----BEGIN IMAGE-----
 
-![Sas Bahu Temple, Gwalior Fort, Madhya Pradesh, India (© ImagesofIndia/Shutterstock)](https://bing.com/th?id=OHR.GwaliorTemple_EN-US3688152393_UHD.jpg&w=1000)
-*[Sas Bahu Temple, Gwalior Fort, Madhya Pradesh, India (© ImagesofIndia/Shutterstock)](https://bing.com/th?id=OHR.GwaliorTemple_EN-US3688152393_UHD.jpg)*
+![Chocolate Hills in Bohol, Philippines (© Maciej Rutkowski/Getty Images)](https://bing.com/th?id=OHR.BoholHills_EN-US7945485029_UHD.jpg&w=1000)
+*[Chocolate Hills in Bohol, Philippines (© Maciej Rutkowski/Getty Images)](https://bing.com/th?id=OHR.BoholHills_EN-US7945485029_UHD.jpg)*
 
 ------END IMAGE------
 

@@ -3,8 +3,8 @@
 
 -----BEGIN IMAGE-----
 
-![Chocolate Hills in Bohol, Philippines (© Maciej Rutkowski/Getty Images)](https://bing.com/th?id=OHR.BoholHills_EN-US7945485029_UHD.jpg&w=1000)
-*[Chocolate Hills in Bohol, Philippines (© Maciej Rutkowski/Getty Images)](https://bing.com/th?id=OHR.BoholHills_EN-US7945485029_UHD.jpg)*
+![Rocca Calascio castle, Abruzzo, Italy (© Robert Harding/Adobe Stock)](https://bing.com/th?id=OHR.CastleCalascio_EN-US8069987053_UHD.jpg&w=1000)
+*[Rocca Calascio castle, Abruzzo, Italy (© Robert Harding/Adobe Stock)](https://bing.com/th?id=OHR.CastleCalascio_EN-US8069987053_UHD.jpg)*
 
 ------END IMAGE------
 

@@ -3,8 +3,8 @@
 
 -----BEGIN IMAGE-----
 
-![Rocca Calascio castle, Abruzzo, Italy (© Robert Harding/Adobe Stock)](https://bing.com/th?id=OHR.CastleCalascio_EN-US8069987053_UHD.jpg&w=1000)
-*[Rocca Calascio castle, Abruzzo, Italy (© Robert Harding/Adobe Stock)](https://bing.com/th?id=OHR.CastleCalascio_EN-US8069987053_UHD.jpg)*
+![Big Ben at midnight on New Year's Eve, London, England (© oversnap/Getty Images)](https://bing.com/th?id=OHR.LondonNYE_EN-US8154555850_UHD.jpg&w=1000)
+*[Big Ben at midnight on New Year's Eve, London, England (© oversnap/Getty Images)](https://bing.com/th?id=OHR.LondonNYE_EN-US8154555850_UHD.jpg)*
 
 ------END IMAGE------
 

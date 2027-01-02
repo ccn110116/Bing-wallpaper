@@ -3,8 +3,8 @@
 
 -----BEGIN IMAGE-----
 
-![Lions resting in a tree, Serengeti National Park, Tanzania (© Photoservice/Getty Images Plus)](https://bing.com/th?id=OHR.TreeLions_EN-US3182095366_UHD.jpg&w=1000)
-*[Lions resting in a tree, Serengeti National Park, Tanzania (© Photoservice/Getty Images Plus)](https://bing.com/th?id=OHR.TreeLions_EN-US3182095366_UHD.jpg)*
+![Mont Blanc massif reflected in Lacs des Chéserys, Chamonix, Haute Savoie, France (© Roberto Moiola/Getty Images)](https://bing.com/th?id=OHR.BlancMassif_EN-US4101528511_UHD.jpg&w=1000)
+*[Mont Blanc massif reflected in Lacs des Chéserys, Chamonix, Haute Savoie, France (© Roberto Moiola/Getty Images)](https://bing.com/th?id=OHR.BlancMassif_EN-US4101528511_UHD.jpg)*
 
 ------END IMAGE------
 
